@@ -1,1 +1,3 @@
-bla
+Most investigations end with a conclusion which gives an answer to the formulated research question or refers to the tested hypothesis. But in case of FrCranMetr, there is no testable hypothesis and therefore no conclusion. A FrCranMetr investigation is carried out just to obtain skull measurements. Using these data sets for ancestry estimation with FORDISC, for instance, requires another extension. However, there is a class Conclusion.FrCranMetr since the RDFBones software assumes that every investigation has its conclusion. In this way, the GUI (graphical user interface) of the software can adapt generically to each extension. Thus, Conclusion.FrCranMetr is just a dummy-class.
+
+[[/Graphs_FrCranMetr/FrCranMetr_Conclusion.jpg]]
