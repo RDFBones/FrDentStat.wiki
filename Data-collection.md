@@ -1,6 +1,6 @@
 During the data collection phase, measurements are performed on the material that the researcher had selected before and the measurements are stored as scalar measurement data of the type _SkullMeasurement_. Although FrCranMetr comprises 36 different cranial and mandibular measurements, not all of them must be performed during an investigation - the completeness or taphonomic state of a skull may impede some measurements.
 
-[[/Graphs_FrCranMetr/FrCranMetr_DataCollection.jpg]]
+[[/Networkgraphs_FrDentStat/DataCollection_FrDentStat.jpg]]
 
 The data collection process basically starts with a specimen which was selected by the researcher during the [specimen collection process](https://github.com/RDFBones/CranioMetrics/wiki/Specimen-collection). Due to restrictions on the 'has specified input' property, only a _Specimen.FrCranMetr.GOL_ can be input of _Assay.FrCranMetr.GOL_. This ensures that the measurements are always performed on suitable material.
 
