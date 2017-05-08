@@ -7,7 +7,7 @@ Each investigation has four sub-processes:
 * [Drawing a conclusion](https://github.com/RDFBones/FrDentStat/wiki/Conclusion)
 * Documenting
 
-[[/Graphs_FrCranMetr/GeneralStructure.jpg]]
+[[/Networkgraphs_FrDentStat/GeneralStructure_FrDentStat.jpg]]
 
 ### Investigation planning
 A FrDentStat investigation always starts with the planning phase. In this phase, researchers agree to carry out a FrDentStat investigation on a human skull. They specify why this skull should be examined. For further information see [investigation planning](https://github.com/RDFBones/FrDentStat/wiki/Investigation-planning).
