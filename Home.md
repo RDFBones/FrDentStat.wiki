@@ -5,14 +5,14 @@ The degree of tooth abrasion is scored according to Herrmann _et al._ 1990. Line
 
 ## Wiki index
 The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in the extension FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropological workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing. This wiki covers the following topics:
-* [Anthropological background](https://github.com/RDFBones/CranioMetrics/wiki/Anthropological-background)
-* [General structure of FrCranMetr](https://github.com/RDFBones/CranioMetrics/wiki/General-structure-of-FrCranMetr)
-* [Investigation planning](https://github.com/RDFBones/CranioMetrics/wiki/Investigation-planning)
-     - [Study design](https://github.com/RDFBones/CranioMetrics/wiki/Study-design)
-* [Study design execution](https://github.com/RDFBones/CranioMetrics/wiki/Study-design-execution)
-     - [Specimen collection](https://github.com/RDFBones/CranioMetrics/wiki/Specimen-collection)
-     - [Data collection](https://github.com/RDFBones/CranioMetrics/wiki/Data-collection)
-* [Conclusion](https://github.com/RDFBones/CranioMetrics/wiki/Conclusion)
+* [Anthropological background](https://github.com/RDFBones/FrDentStat/wiki/Anthropological-background)
+* [General structure of FrCranMetr](https://github.com/RDFBones/FrDentStat/wiki/General-structure-of-FrDentStat)
+* [Investigation planning](https://github.com/RDFBones/FrDentStat/wiki/Investigation-planning)
+     - [Study design](https://github.com/RDFBones/FrDentStat/wiki/Study-design)
+* [Study design execution](https://github.com/RDFBones/FrDentStat/wiki/Study-design-execution)
+     - [Specimen collection](https://github.com/RDFBones/FrDentStat/wiki/Specimen-collection)
+     - [Data collection](https://github.com/RDFBones/FrDentStat/wiki/Data-collection)
+* [Conclusion](https://github.com/RDFBones/FrDentStat/wiki/Conclusion)
 
 The network graphs shown in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBones-O wiki.
 
