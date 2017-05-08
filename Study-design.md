@@ -1,6 +1,6 @@
 The study design is a bundle of information that is used to define a specific type of investigation. It provides answers to the following questions. What material is suitable for this type of investigation? Which assays are carried out? What kinds of data are collected? Therefore, a detailed study design lies at the heart of every extension.
 
-[[/Graphs_FrCranMetr/StudyDesign.jpg]]
+[[/Networkgraphs_FrDentStat/StudyDesign_FrDentStat.jpg]]
 
 ### Protocol
 According to the OBI ontology, a protocol is defined as follows:
