@@ -1,4 +1,4 @@
-[[/Graphs_FrCranMetr/Planning.jpg]]
+[[/Networkgraphs_FrDentStat/Planning_FrDentStat.jpg]]
 
 The planning phase is the first sub-process of FrDentStat. It starts with an instance of _Planning.FrDentStat_ which may relate to reports, minutes or other kinds of documents. Generally, it is used to document all activities and preparations which were undertaken before a FrDentStat investigation is executed. It may explain why measurements are taken from a specific skull: as part of a research project or due to repatriation claims, for instance.
 
