@@ -1,3 +1,3 @@
 Most investigations end with a conclusion which gives an answer to the formulated research question or refers to the tested hypothesis. But in case of FrDentStat, there is no testable hypothesis and therefore no conclusion. A FrDentStat investigation is carried out just to document several dental pathologies. Using these data to conclude on the oral health of a specific population requires another extension which has data sets from several FrDentStat investigations as input. However, there is a class Conclusion.FrDentStat since the RDFBones software assumes that every investigation has its conclusion. In this way, the GUI (graphical user interface) of the software can adapt generically to each extension. Thus, DrawingAConclusion.FrDentStat and Conclusion.FrDentStat are just dummy-classes.
 
-[[/Graphs_FrCranMetr/FrCranMetr_Conclusion.jpg]]
+[[/Networkgraphs_FrDentStat/Conclusion_FrDentStat.jpg]]
