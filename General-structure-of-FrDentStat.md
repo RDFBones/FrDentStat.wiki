@@ -1,4 +1,4 @@
-Recording the dental status of human skeletons is regarded as an [investigation](https://github.com/RDFBones/RDFBones-O/wiki/Investigations) in the framework of RDFBones because these processes are carried out to obtain a clearly defined output. Each instance of _Investigation.FrDentStat_ corresponds to the examination of a single human skull. If a research project aims at analysing the dental status data of _n_ skulls, the project comprises _n_ investigations.
+Recording the dental status of human skeletons is regarded as an [investigation](https://github.com/RDFBones/RDFBones-O/wiki/Investigations) in the framework of RDFBones because this process is carried out to obtain a clearly defined output. Each instance of _Investigation.FrDentStat_ corresponds to the examination of a single human skull. If a research project aims at analysing the dental status data of _n_ skulls, the project comprises _n_ investigations.
 
 Each investigation has four sub-processes:
 
