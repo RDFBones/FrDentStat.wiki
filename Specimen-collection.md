@@ -10,11 +10,11 @@ The input of the specimen collection process is automatically given by the RDFBo
 
 Querying the ontology along these lines, the software automatically pre-screens the skeletal inventories for potential specimen.
 
-In case of Periodontosis, only complete teeth and corresponding open tooth sockets are potential specimen. All instances within the range of the skeletal material specification which satisfy the criteria given above are automatically given as input.
+In case of Periodontitis, only complete teeth and corresponding open tooth sockets are potential specimen. All instances within the range of the skeletal material specification which satisfy the criteria given above are automatically given as input.
 The restrictions on the _'has specified input'_ property and the skeletal material requirement ensure that the specimen collection process fulfills the corresponding specimen collection objective.
 
 ### Output
-While the input of the specimen collection process is determined by the RDFBones software, the researcher determines the output of the specimen collection process by examining the suggested input. Only for the material that the researcher finds suitable, instances of _Specimen.Periodontosis_, for instance, are created. The exact requirements for selecting specimens may be specified in the research plan (see [investigation planning](https://github.com/RDFBones/FrDentStat/wiki/Investigation-planning)).
+While the input of the specimen collection process is determined by the RDFBones software, the researcher determines the output of the specimen collection process by examining the suggested input. Only for the material that the researcher finds suitable, instances of _Specimen.Periodontitis_, for instance, are created. The exact requirements for selecting specimens may be specified in the research plan (see [investigation planning](https://github.com/RDFBones/FrDentStat/wiki/Investigation-planning)).
 
 ### Skeletal material specification
 The _SkeletalMaterialSpecification.FrDentStat_ which is a part of the plan defines the range within which the RDFBones software searches for potential specimen. As default, _'Primary dental inventory for tooth positions'_ is selected. Thus, the software screens all primary dental inventories for potential specimen.
