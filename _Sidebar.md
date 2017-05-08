@@ -1,6 +1,6 @@
 * [Home](https://github.com/RDFBones/FrDentStat/wiki)
 * [Anthropological background](https://github.com/RDFBones/FrDentStat/wiki/Anthropological-background)
-* [General structure of FrCranMetr](https://github.com/RDFBones/FrDentStat/wiki/General-structure-of-FrDentStat)
+* [General structure of FrDentStat](https://github.com/RDFBones/FrDentStat/wiki/General-structure-of-FrDentStat)
 * [Investigation planning](https://github.com/RDFBones/FrDentStat/wiki/Investigation-planning)
      - [Study design](https://github.com/RDFBones/FrDentStat/wiki/Study-design)
 * [Study design execution](https://github.com/RDFBones/FrDentStat/wiki/Study-design-execution)
