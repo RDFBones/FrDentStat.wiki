@@ -1,7 +1,7 @@
 During the specimen collection process, the material (on which the assays are performed afterwards) is selected.
 Since a FrCranMetr investigation represents the examination of a single human skull, the specimens which are selected during the specimen collection must belong to the same skull.
 
-[[Graphs_FrCranMetr/SpecCollProc2.jpg]]
+[[Networkgraphs_FrDentStat/SpecimenCollection_FrDentStat.jpg]]
 
 ### Input
 The input of the specimen collection process is automatically given by the RDFBones software. For this purpose, the RDFBones software utilises the following elements of the ontology:
@@ -20,7 +20,7 @@ The researcher's expert judgement is required since the input of the specimen co
 
 ### Skeletal material specification
 The _SkeletalMaterialSpecification.FrCranMetr_ which is a part of the plan defines the range within which the RDFBones software searches for potential specimen. As default, _'Skeletal inventory'_ is selected. Thus, the software screens all skeletal inventories, i. e. all the material within a skeletal collection. If a skeletal collection comprises several sub-collections, for example a historic skull collection and a collection with skeletons from archaeological excavations, the researcher may adjust the range individually for each research project or even investigation. For example, if the researcher defines the restriction _SkeletalMaterialSpecification.FrCranMetr 'is about' some SkeletalInventory.SkullCollection_, then the software just pre-screens all material from the skull collection and material from the archaeological collection cannot be selected as potential specimen in the RDFBones software.
-[[/Graphs_FrCranMetr/SpecCollProc1.jpg]]
+[[/Networkgraphs_FrDentStat/SpecimenCollection2_FrDentStat.jpg]]
 
 ### Note on specimen collection in the RDFBones software
 At the moment, the specimen collection process is implicitly processed in the RDFBones software. If you add a new assay to the study design execution you may select a skeletal element from a drop-down menu as input. The instances suggested in the drop-down menu are the potential specimens pre-screened by the software, but you add them directly as input of an assay - the relevant triples (for specimen collection process, specimen etc.) are generated in the background.
