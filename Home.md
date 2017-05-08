@@ -1,9 +1,7 @@
-## Extension "FrCranMetr" for RDFBones-O
-This is an RDFBones extension for craniometrics. The landmark-based cranial and mandibular measurements of FrCranMetr are according to Burns 2007. However, the extension was named "FrCranMetr" for two reasons. First, the abbreviation should be consistent with all the other extensions developed for RDFBones. Second, table 3.3 of Burns 2007 was used at the department of Biological Anthropology Freiburg to record a subset of craniometric measurements taken from skulls from the Alexander Ecker Collection in order to deal with repatriation claims. For further information on the Alexander Ecker Collection cf. Kästner et al. 2011.
+## Extension "FrDentStat" for RDFBones-O
+This is an RDFBones extension for the documentation of the dental status of human skeletons. FrDentStat comprises the degree and localization of caries lesions, the degree of dental calculus, tooth abrasion, linear enamel hypoplasia as well as periodontosis and periodontitis. The extension is based on the data entry form for teeth and jaw that is used at the department of Biological Anthropology Freiburg. Due to repatriation claims, the dental status of several skulls from the Alexander Ecker Collection was recorded. The research project "Human Skeletal Collections" aims at developing a software to digitize and archive these data and make them accessible for future research.For further information on the Alexander Ecker Collection cf. Kästner _et al._ 2011.
 
-Since the set of measurements contained in FrCranMetr is congruent with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/), the data sets generated in FrCranMetr investigations can be further used for ancestry or sex estimation with [FORDISC](https://fac.utk.edu/fordisc-3-1-personal-computer-forensic-discriminant-functions/).
-
-Furthermore, FrCranMetr is enriched with detailed information on the landmarks used. In the [OBO-version of the FMA](http://www.obofoundry.org/ontology/fma.html), cranial and mandibular landmarks are subclasses of 'Anatomical points of skull'. These classes were integrated in FrCranMetr and the landmark definitions from Burns 2007 were added as descriptions to the relevant classes. Thus, FrCranMetr is more than just a spreadsheet for data entry: FrCranMetr documents the whole investigation process and thereby contributes to transparency and repeatability of anthropological investigations. 
+The degree of tooth abrasion is scored according to Herrmann _et al._ 1990. Linear enamel hypoplasia, dental calculus, periodontosis and periodontitis are scored according to Schultz 1988. For the documentation of the degree and localization of caries, the internal standards of the Biological Anthropology Freiburg are used.
 
 ## Wiki index
 The structure of the FrCranMetr ontology is based on the concept of RDFBones extensions first elaborated in the extension FrSexEst. Thus, this wiki is shorter than the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) and focuses more on the anthropological workflow. Readers interested in developing their own extension should rather have a look at the [FrSexEst wiki](https://github.com/RDFBones/FrSexEst/wiki) which discusses some technical as well as philosophical/ontological issues related to extension writing. This wiki covers the following topics:
@@ -19,10 +17,6 @@ The structure of the FrCranMetr ontology is based on the concept of RDFBones ext
 The network graphs shown in this wiki follow the [key to symbols in network graphs](https://github.com/RDFBones/RDFBones-O/wiki/Network-graph-legend) defined in the RDFBones-O wiki.
 
 ## References
-Burns, K. R. (2007). Forensic anthropology training manual. Pearson Education.
+Herrmann, B., Grupe, G., Hummel, S., Piepenbrink, H., & Schutkowski, H. (1990). Prähistorische Anthropologie: Leitfaden der Feld- und Labormethoden. Springer-Verlag.
 
-FORDISC help file: http://math.mercyhurst.edu/~sousley/Fordisc/Help/Fordisc3_Help.pdf, accessed on the 28th of February 2017
-
-Kästner, M., Ortolf, S., Rüdell, A., Möller, D., & Wittwer-Backofen, U. (2011). The Alexander Ecker Collection in Freiburg. Documenta Archaeobiologiae, 8, 275-284.
-
-
+Schultz, M. (1988). Paläopathologische Diagnostik. In: Knußmann, R. Anthropologie. Handbuch der vergleichenden Biologie des Menschen, Band 1, 480-496.
