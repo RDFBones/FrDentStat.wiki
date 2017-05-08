@@ -1,6 +1,6 @@
 [[/Networkgraphs_FrDentStat/Planning_FrDentStat.jpg]]
 
-The planning phase is the first sub-process of FrDentStat. It starts with an instance of _Planning.FrDentStat_ which may relate to reports, minutes or other kinds of documents. Generally, it is used to document all activities and preparations which were undertaken before a FrDentStat investigation is executed. It may explain why measurements are taken from a specific skull: as part of a research project or due to repatriation claims, for instance.
+The planning phase is the first sub-process of FrDentStat. It starts with an instance of _Planning.FrDentStat_ which may relate to reports, minutes or other kinds of documents. Generally, it is used to document all activities and preparations which were undertaken before a FrDentStat investigation is executed. It may explain why the dental status of specific skull is examined: as part of a research project or due to repatriation claims, for instance.
 
 The output of _Planning.FrDentStat_ is always the _StudyDesign.FrDentStat_. The study design is characteristic for this type of investigation and contains further information on what kinds of data are collected, which skeletal material is required and how it is selected as well as specifications of the data collection procedures. See [study design](https://github.com/RDFBones/FrDentStat/wiki/Study-design) for further information.
 
