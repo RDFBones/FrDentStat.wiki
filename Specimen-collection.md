@@ -1,8 +1,6 @@
 During the specimen collection process, the material (on which the assays are performed afterwards) is selected.
 Since a FrDentStat investigation represents the examination of a single human skull, the specimens which are selected during the specimen collection must belong to the same skull.
 
-[[Networkgraphs_FrDentStat/SpecimenCollection_FrDentStat.jpg]]
-
 ### Input
 The input of the specimen collection process is automatically given by the RDFBones software. For this purpose, the RDFBones software utilizes the following elements of the ontology:
 + The restrictions on the object property _'has specified input'_ determine which skeletal elements can be proposed as potential specimen by the software
